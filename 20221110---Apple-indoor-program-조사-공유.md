@@ -10,7 +10,7 @@
   ---
   | No. | 주제 | 논의 시간 | 논의자 |
   | --- | ---- |--- |---|
-  |1|Apple indoor positioning 기술 조사 내용 공유|30m|김종헌|
+  |1|[Apple indoor positioning](https://github.com/hy-22f-capstone-project-fifteenth-alive/Indoor-navigate-application/wiki/Programming-Indoor-Map-&-Positioning-with-iOS-Native-Framework) 기술 조사 내용 공유|30m|김종헌|
   |2|다음 교수님 미팅 발표 내용 논의|10m|김종헌, 신수용|
   |3|다음 미팅 주제 논의|10m|김종헌, 신수용|
 
