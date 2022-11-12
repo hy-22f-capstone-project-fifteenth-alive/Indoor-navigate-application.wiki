@@ -1,5 +1,9 @@
 ## 🏠 [HOME](https://github.com/hy-22f-capstone-project-fifteenth-alive/Indoor-navigate-application/wiki)
 
+## 📑 프로젝트 기획
+
+* [프로젝트 소개](https://github.com/hy-22f-capstone-project-fifteenth-alive/Indoor-navigate-application/wiki/%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EC%86%8C%EA%B0%9C)
+
 ## 🗒️ 회의록
 <details>
   <summary>팀 미팅</summary>
