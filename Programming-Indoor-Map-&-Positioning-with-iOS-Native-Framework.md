@@ -1,4 +1,4 @@
-Mentioned in Capstone Meeting [20221110](https://github.com/hy-22f-capstone-project-fifteenth-alive/Indoor-navigate-application/wiki/%ED%9A%8C%EC%9D%98%EB%A1%9D#apple-indoor-program-%EC%A1%B0%EC%82%AC-%EA%B3%B5%EC%9C%A0) 
+Mentioned in Capstone Weekly Meeting [20221110 Apple indoor program 조사 공유](https://github.com/hy-22f-capstone-project-fifteenth-alive/Indoor-navigate-application/wiki/20221110---Apple-indoor-program-%EC%A1%B0%EC%82%AC-%EA%B3%B5%EC%9C%A0) 
 
 ## 키워드
 
