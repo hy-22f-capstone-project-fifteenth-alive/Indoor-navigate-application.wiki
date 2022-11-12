@@ -1,5 +1,26 @@
 ## 🏠 [HOME](https://github.com/hy-22f-capstone-project-fifteenth-alive/Indoor-navigate-application/wiki)
 
-## 팀 회의록
+## 🗒️ 회의록
+<details>
+  <summary>팀 미팅</summary>
+  </br>
 
-## 외부 회의록
+* [20221103 개발설계를 위한 기술조사](https://github.com/hy-22f-capstone-project-fifteenth-alive/Indoor-navigate-application/wiki/20221103-%EA%B0%9C%EB%B0%9C%EC%84%A4%EA%B3%84%EB%A5%BC-%EC%9C%84%ED%95%9C-%EA%B8%B0%EC%88%A0%EC%A1%B0%EC%82%AC)
+* [20221110 Apple indoor program 조사 공유](https://github.com/hy-22f-capstone-project-fifteenth-alive/Indoor-navigate-application/wiki/20221110---Apple-indoor-program-%EC%A1%B0%EC%82%AC-%EA%B3%B5%EC%9C%A0)
+
+</details>
+<details>
+  <summary>외부 미팅</summary>
+  </br>
+
+</details>
+
+## 🔧 엔지니어링 위키
+
+## 📚 참고자료
+
+* [20221110 Programming Indoor Map & Positioning with iOS Native Framework](https://github.com/hy-22f-capstone-project-fifteenth-alive/Indoor-navigate-application/wiki/Programming-Indoor-Map-&-Positioning-with-iOS-Native-Framework)
+
+## 🗃️ 템플릿
+
+* [회의록 양식](https://github.com/hy-22f-capstone-project-fifteenth-alive/Indoor-navigate-application/wiki/%ED%9A%8C%EC%9D%98%EB%A1%9D-%EC%96%91%EC%8B%9D)
