@@ -20,9 +20,10 @@
 
 ## 📚 참고자료
 
-* [20221103 WiFi indoor positioning](https://github.com/hy-22f-capstone-project-fifteenth-alive/Indoor-navigate-application/wiki/20221103-WiFi-indoor-positioning)
-* [20221110 Programming Indoor Map & Positioning with iOS Native Framework](https://github.com/hy-22f-capstone-project-fifteenth-alive/Indoor-navigate-application/wiki/Programming-Indoor-Map-&-Positioning-with-iOS-Native-Framework)
+- [20221103 WiFi indoor positioning](https://github.com/hy-22f-capstone-project-fifteenth-alive/Indoor-navigate-application/wiki/20221103-WiFi-indoor-positioning)
+- [20221110 Programming Indoor Map & Positioning with iOS Native Framework](https://github.com/hy-22f-capstone-project-fifteenth-alive/Indoor-navigate-application/wiki/Programming-Indoor-Map-&-Positioning-with-iOS-Native-Framework)
 
 ## 🗃️ 템플릿
 
-* [회의록 양식](https://github.com/hy-22f-capstone-project-fifteenth-alive/Indoor-navigate-application/wiki/%ED%9A%8C%EC%9D%98%EB%A1%9D-%EC%96%91%EC%8B%9D)
+- [회의록 양식](https://github.com/hy-22f-capstone-project-fifteenth-alive/Indoor-navigate-application/wiki/%ED%9A%8C%EC%9D%98%EB%A1%9D-%EC%96%91%EC%8B%9D)
+  - Inspired by [Nansogong - Meeting Minutes Template](https://github.com/Nansogong/Attendance-System/wiki/Meeting-Minutes-Template)
