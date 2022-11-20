@@ -32,3 +32,4 @@
 ## 🗃️ 템플릿
 
 * [회의록 양식](https://github.com/hy-22f-capstone-project-fifteenth-alive/Indoor-navigate-application/wiki/%ED%9A%8C%EC%9D%98%EB%A1%9D-%EC%96%91%EC%8B%9D)
+* [소프트웨어 요구사항 명세서](https://github.com/hy-22f-capstone-project-fifteenth-alive/Indoor-navigate-application/wiki/%EC%86%8C%ED%94%84%ED%8A%B8%EC%9B%A8%EC%96%B4-%EC%9A%94%EA%B5%AC%EC%82%AC%ED%95%AD-%EB%AA%85%EC%84%B8%EC%84%9C)
