@@ -15,6 +15,7 @@
 * [20221103 개발설계를 위한 기술조사](https://github.com/hy-22f-capstone-project-fifteenth-alive/Indoor-navigate-application/wiki/20221103-%EA%B0%9C%EB%B0%9C%EC%84%A4%EA%B3%84%EB%A5%BC-%EC%9C%84%ED%95%9C-%EA%B8%B0%EC%88%A0%EC%A1%B0%EC%82%AC)
 * [20221110 Apple indoor program 조사 공유](https://github.com/hy-22f-capstone-project-fifteenth-alive/Indoor-navigate-application/wiki/20221110-Apple-indoor-program-%EC%A1%B0%EC%82%AC-%EA%B3%B5%EC%9C%A0)
 * [20221117 프로젝트 진행 계획 고도화](https://github.com/hy-22f-capstone-project-fifteenth-alive/Indoor-navigate-application/wiki/20221117-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EC%A7%84%ED%96%89-%EA%B3%84%ED%9A%8D-%EA%B3%A0%EB%8F%84%ED%99%94)
+* [20221124 중간 발표 자료 피드백 정리](https://github.com/hy-22f-capstone-project-fifteenth-alive/Indoor-navigate-application/wiki/20221124-%EC%A4%91%EA%B0%84-%EB%B0%9C%ED%91%9C-%EC%9E%90%EB%A3%8C-%ED%94%BC%EB%93%9C%EB%B0%B1-%EC%A0%95%EB%A6%AC)
 
 </details>
 <details>
