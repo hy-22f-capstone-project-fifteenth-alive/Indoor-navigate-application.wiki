@@ -4,6 +4,7 @@
 
 * [프로젝트 소개](https://github.com/hy-22f-capstone-project-fifteenth-alive/Indoor-navigate-application/wiki/%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EC%86%8C%EA%B0%9C)
 * [프로젝트 제작 로드맵](https://github.com/hy-22f-capstone-project-fifteenth-alive/Indoor-navigate-application/wiki/%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EC%A0%9C%EC%9E%91-%EB%A1%9C%EB%93%9C%EB%A7%B5)
+* [[개발 용어 정의서]]
 
 ## 🗒️ 회의록
 <details>
