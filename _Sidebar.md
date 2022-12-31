@@ -17,6 +17,7 @@
 * [20221124 중간 발표 자료 피드백 정리](https://github.com/hy-22f-capstone-project-fifteenth-alive/Indoor-navigate-application/wiki/20221124-%EC%A4%91%EA%B0%84-%EB%B0%9C%ED%91%9C-%EC%9E%90%EB%A3%8C-%ED%94%BC%EB%93%9C%EB%B0%B1-%EC%A0%95%EB%A6%AC)
 * [20221201 향후 개발 계획 수립](https://github.com/hy-22f-capstone-project-fifteenth-alive/Indoor-navigate-application/wiki/20221201-%ED%96%A5%ED%9B%84-%EA%B0%9C%EB%B0%9C-%EA%B3%84%ED%9A%8D-%EC%88%98%EB%A6%BD)
 * [20221222 DB 스키마 작성 및 개발 계획 산정](https://github.com/hy-22f-capstone-project-fifteenth-alive/Indoor-navigate-application/wiki/20221222-DB-%EC%8A%A4%ED%82%A4%EB%A7%88-%EC%9E%91%EC%84%B1-%EB%B0%8F-%EA%B0%9C%EB%B0%9C-%EA%B3%84%ED%9A%8D-%EC%82%B0%EC%A0%95)
+* [20221229 데이터 스키마 설계](https://github.com/hy-22f-capstone-project-fifteenth-alive/Indoor-navigate-application/wiki/20221229-%EB%8D%B0%EC%9D%B4%ED%84%B0-%EC%8A%A4%ED%82%A4%EB%A7%88-%EC%84%A4%EA%B3%84)
 
 </details>
 <details>
