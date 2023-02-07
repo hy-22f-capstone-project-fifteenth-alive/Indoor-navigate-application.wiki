@@ -1,6 +1,8 @@
 ## System Design Decisions
 - OAuth2 Authorization Type 중 Authorization Code Grant 타입을 사용한다.
     - 개발하는 애플리케이션이 자체 백엔드 서비스를 갖춘 3-Tier Application으로 Credentials를 안전하게 보관하기에 적합하다고 판단.
+- Access Token은 서버에 저장하며 클라이언트로 전달하지 않는다.
+- Session Storage는 서버에서 관할하며 클라이언트에는 쿠키를 이용해 session id만 전달한다.
 
 ## Flowchart
 ```mermaid
