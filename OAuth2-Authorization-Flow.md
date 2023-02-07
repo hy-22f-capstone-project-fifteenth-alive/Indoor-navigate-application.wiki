@@ -36,4 +36,5 @@ sequenceDiagram
 
 ## References
 
-[[Method: token | IAM Documentation | Google Cloud](https://cloud.google.com/iam/docs/reference/sts/rest/v1/TopLevel/token#response-body)](https://cloud.google.com/iam/docs/reference/sts/rest/v1/TopLevel/token#response-body)
+- [OAuth2 Guide](https://github.com/hy-22f-capstone-project-fifteenth-alive/Indoor-navigate-application/wiki/OAuth2-Guide)
+- [Method: token | IAM Documentation | Google Cloud](https://cloud.google.com/iam/docs/reference/sts/rest/v1/TopLevel/token#response-body)
