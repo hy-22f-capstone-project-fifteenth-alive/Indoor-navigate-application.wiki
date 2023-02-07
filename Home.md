@@ -38,6 +38,7 @@
 - [20221103 WiFi indoor positioning](https://github.com/hy-22f-capstone-project-fifteenth-alive/Indoor-navigate-application/wiki/20221103-WiFi-indoor-positioning)
 - [20221110 Programming Indoor Map & Positioning with iOS Native Framework](https://github.com/hy-22f-capstone-project-fifteenth-alive/Indoor-navigate-application/wiki/Programming-Indoor-Map-&-Positioning-with-iOS-Native-Framework)
 - [Manipulating geospatial data](https://github.com/hy-22f-capstone-project-fifteenth-alive/Indoor-navigate-application/wiki/Manipulating-geospatial-data)
+* [OAuth2 Guide](https://github.com/hy-22f-capstone-project-fifteenth-alive/Indoor-navigate-application/wiki/OAuth2-Guide)
 
 ## 🗃️ 템플릿
 
