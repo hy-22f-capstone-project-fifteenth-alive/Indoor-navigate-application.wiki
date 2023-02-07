@@ -1,0 +1,39 @@
+## System Design Decisions
+- OAuth2 Authorization Type 중 Authorization Code Grant 타입을 사용한다.
+    - 개발하는 애플리케이션이 자체 백엔드 서비스를 갖춘 3-Tier Application으로 Credentials를 안전하게 보관하기에 적합하다고 판단.
+
+## Flowchart
+```mermaid
+sequenceDiagram
+    actor John as John Burr
+    participant FE as React Web Client
+    participant BE as Spring API Server
+    participant AUTH as Google Authorization Server
+    participant RESOURCE as Google Resource Server
+    par Access Token 생성
+        John->>FE: 웹페이지 접속
+        FE->>BE: 인증 필요한 API 요청
+        BE->>FE: 401 Not Authenticated
+        FE->> AUTH: 구글 로그인 페이지로 이동
+        activate AUTH
+        John->>AUTH: 구글 로그인 정보 입력 & 정보 제공 허용
+        AUTH->>FE: 302 Redirect to API (with Authorization Code)
+        deactivate AUTH
+        FE->>BE: 세션 생성 요청(Authorization Code 전달)
+        BE->>AUTH: Access Token 생성 요청(Authorization Code 전달)
+        AUTH->>AUTH: Authorization Code 검증
+        AUTH->>BE: Access Token 전달
+        BE->>BE: Access Token 스토리지에 저장
+        BE->>RESOURCE: 구글 사용자 프로필 요청
+        RESOURCE->>RESOURCE: Access Token 검증
+        RESOURCE->>BE: 구글 사용자 프로필 전달
+        BE->>BE: 회원 데이터 생성 & 세션 생성
+        BE-->>FE: Set Cookie - JSESSION
+        BE->>FE: 302 Redirect to /complete
+        FE->>John: 로그인 후 페이지로 이동
+    end
+```
+
+## References
+
+[[Method: token | IAM Documentation | Google Cloud](https://cloud.google.com/iam/docs/reference/sts/rest/v1/TopLevel/token#response-body)](https://cloud.google.com/iam/docs/reference/sts/rest/v1/TopLevel/token#response-body)
