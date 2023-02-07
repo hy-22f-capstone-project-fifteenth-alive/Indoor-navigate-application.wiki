@@ -15,16 +15,23 @@ sequenceDiagram
         FE->>BE: 인증 필요한 API 요청
         BE->>FE: 401 Not Authenticated
         FE->> AUTH: 구글 로그인 페이지로 이동
+        Note over FE, AUTH: Requires Client ID
         activate AUTH
         John->>AUTH: 구글 로그인 정보 입력 & 정보 제공 허용
-        AUTH->>FE: 302 Redirect to API (with Authorization Code)
+        alt 로그인 / 인가 승인 실패
+            AUTH->>FE: 4xx Authorization Failed
+        else 로그인 및 인가 승인 완료
+            AUTH->>FE: 302 Redirect to API (with Authorization Code)
+        end
         deactivate AUTH
         FE->>BE: 세션 생성 요청(Authorization Code 전달)
-        BE->>AUTH: Access Token 생성 요청(Authorization Code 전달)
+        BE->>AUTH: Access Token 생성 요청
+        Note over BE,AUTH: Requires Client ID, Client Secret, Authorization Code
         AUTH->>AUTH: Authorization Code 검증
         AUTH->>BE: Access Token 전달
         BE->>BE: Access Token 스토리지에 저장
         BE->>RESOURCE: 구글 사용자 프로필 요청
+        Note over BE, RESOURCE: Requires Access Token
         RESOURCE->>RESOURCE: Access Token 검증
         RESOURCE->>BE: 구글 사용자 프로필 전달
         BE->>BE: 회원 데이터 생성 & 세션 생성
