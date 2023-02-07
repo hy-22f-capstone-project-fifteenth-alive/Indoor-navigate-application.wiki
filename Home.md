@@ -31,6 +31,7 @@
 ## 🔧 엔지니어링 위키
 * [[개발 용어 정의서]]
 * [개발 가이드라인](https://github.com/hy-22f-capstone-project-fifteenth-alive/Indoor-navigate-application/wiki/%EA%B0%9C%EB%B0%9C-%EA%B0%80%EC%9D%B4%EB%93%9C%EB%9D%BC%EC%9D%B8)
+* [OAuth2 Authorization Flow](https://github.com/hy-22f-capstone-project-fifteenth-alive/Indoor-navigate-application/wiki/OAuth2-Authorization-Flow)
 
 ## 📚 참고자료
 
