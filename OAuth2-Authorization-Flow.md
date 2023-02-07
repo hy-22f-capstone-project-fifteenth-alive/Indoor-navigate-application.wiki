@@ -40,6 +40,20 @@ sequenceDiagram
         FE->>John: 로그인 후 페이지로 이동
     end
 ```
+## 용어 해설
+### Actor
+- John Burr: 브라우저를 통해 웹 애플리케이션을 조작하는 사용자
+- React Web Client: 브라우저에서 동작하는 웹 애플리케이션
+- Spring API Server: 회원 정보 및 비즈니스 도메인의 기능, 리소스 제공하는 API 서버
+- Google Authorization Server: Google OAuth2 Provider 서버로서 Access Token 및 Refresh Token 발급 관장
+- Google Resource Server: Google 리소스 서버로서 Google 서비스에서 제공하는 리소스 및 기능 API 제공
+
+### Data
+- Client ID: Google OAuth2 Provider를 사용하는 애플리케이션 등록 ID. 공**개 데이터**
+- Client Secret: Google OAuth2 Provider를 사용하는 애플리케이션에 발급된 비밀 키값. **비공개 데이터**
+- Authorization Token: OAuth2 Access Token, Refresh Token 발급 요청에 필요한 **일회성 코드**
+- Access Token: OAuth2 인가 사용자에 대해 생성된 기간 한정 토큰. Google Resource 요청시 필요
+- Refresh Token: OAuth2 인가 사용자에 대해 생성된 기간 한정 토큰(Access Token보다 TTL 김). Access Token 만료시 재발급 요청을 위해 사용
 
 ## References
 
